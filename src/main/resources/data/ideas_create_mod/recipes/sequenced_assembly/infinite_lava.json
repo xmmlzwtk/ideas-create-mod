@@ -1,0 +1,69 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:empty_blaze_burner"
+  },
+  "loops": 100,
+  "results": [
+    {
+      "item": "ideas_create_mod:infinite_lava_source"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "ideas_create_mod:incomplete_infinite_lava"
+        },
+        {
+          "amount": 250,
+          "fluid": "minecraft:lava",
+          "nbt": {}
+        }
+      ],
+      "results": [
+        {
+          "item": "ideas_create_mod:incomplete_infinite_lava"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "ideas_create_mod:incomplete_infinite_lava"
+        },
+        {
+          "item": "minecraft:blaze_rod"
+        }
+      ],
+      "results": [
+        {
+          "item": "ideas_create_mod:incomplete_infinite_lava"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "ideas_create_mod:incomplete_infinite_lava"
+        },
+        {
+          "amount": 250,
+          "fluid": "minecraft:lava",
+          "nbt": {}
+        }
+      ],
+      "results": [
+        {
+          "item": "ideas_create_mod:incomplete_infinite_lava"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "ideas_create_mod:incomplete_infinite_lava"
+  }
+}

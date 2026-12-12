@@ -59,6 +59,11 @@ public class ModItems {
                     () -> new Item(new Item.Properties()));
 
     
+    /** 未完成的无限岩浆：序列装配（空烈焰燃烧器 → 无限岩浆）的中间物品。 */
+    public static final RegistryObject<SequencedAssemblyItem> INCOMPLETE_INFINITE_LAVA =
+            ITEMS.register("incomplete_infinite_lava",
+                    () -> new SequencedAssemblyItem(new Item.Properties()));
+
     /** 无限岩浆方块物品。 */
     public static final RegistryObject<BlockItem> INFINITE_LAVA_SOURCE =
             ITEMS.register("infinite_lava_source",
