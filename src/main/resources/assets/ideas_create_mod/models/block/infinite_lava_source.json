@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "minecraft:block/lava_still"
+    "all": "ideas_create_mod:block/infinite_lava_source"
   }
 }
