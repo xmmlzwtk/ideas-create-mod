@@ -75,13 +75,28 @@
 
 ---
 
-## 三、安装
+## 三、新增方块
+
+### 无限岩浆（Infinite Lava）
+
+- **获取方式**：配方即将加入（开发中），当前版本可通过创造模式物品栏获取。
+- **用途**：内置**取之不尽的熔岩**。
+- **抽取方式**：
+  - ✅ 机械动力动力泵（Pump）可直接抽取；
+  - ✅ 其他科技模组管道（Mekanism、热力系列、Pipez 等，凡支持 Forge 流体能力者）均可抽取；
+  - ❌ 铁桶右键无效，不能直接装取岩浆。
+
+> 该方块是实心方块而非流体方块，因此铁桶无法装取；它通过方块实体向外暴露无限熔岩，抽取永不枯竭。
+
+---
+
+## 四、安装
 
 1. 安装 [Minecraft Forge 47.x](https://files.minecraftforge.net/)（1.20.1）
 2. 安装 [机械动力 Create 6.0.8+](https://modrinth.com/mod/create)
 3. 下载本模组 jar 放入 `mods` 文件夹（推荐同时安装 JEI）
 
-## 四、开发与构建
+## 五、开发与构建
 
 ```bash
 gradlew runClient   # 启动开发客户端（内置 Create + JEI）
@@ -92,7 +107,7 @@ gradlew build       # 打包 -> build/libs/*.jar
 
 环境：Java 17、Minecraft 1.20.1、Forge 47.4.10、Create 6.0.8、ForgeGradle 6。
 
-## 五、许可协议
+## 六、许可协议
 
 本项目采用 **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE)**。
 

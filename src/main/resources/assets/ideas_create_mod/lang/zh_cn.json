@@ -6,5 +6,6 @@
   "item.ideas_create_mod.incomplete_creation_core": "不完整的创造核心",
   "item.ideas_create_mod.creation_core": "创造核心",
   "item.ideas_create_mod.incomplete_kinetic_mechanism": "不完整的动力构件",
-  "item.ideas_create_mod.kinetic_mechanism": "动力构件"
+  "item.ideas_create_mod.kinetic_mechanism": "动力构件",
+  "block.ideas_create_mod.infinite_lava_source": "无限岩浆"
 }

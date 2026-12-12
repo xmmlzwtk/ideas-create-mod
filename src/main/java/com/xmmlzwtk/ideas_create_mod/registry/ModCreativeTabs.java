@@ -32,6 +32,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.CRUSHED_NETHERRACK.get());
                         output.accept(ModItems.CREATION_CORE.get());
                         output.accept(ModItems.KINETIC_MECHANISM.get());
+                        output.accept(ModItems.INFINITE_LAVA_SOURCE.get());
                         // TODO: 新增物品/方块后，把它们加进这里
                         // output.accept(ModItems.MY_ITEM.get());
                         // output.accept(ModBlocks.MY_BLOCK.get());

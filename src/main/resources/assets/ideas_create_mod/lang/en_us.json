@@ -6,5 +6,6 @@
   "item.ideas_create_mod.incomplete_creation_core": "Incomplete Creation Core",
   "item.ideas_create_mod.creation_core": "Creation Core",
   "item.ideas_create_mod.incomplete_kinetic_mechanism": "Incomplete Kinetic Mechanism",
-  "item.ideas_create_mod.kinetic_mechanism": "Kinetic Mechanism"
+  "item.ideas_create_mod.kinetic_mechanism": "Kinetic Mechanism",
+  "block.ideas_create_mod.infinite_lava_source": "Infinite Lava"
 }

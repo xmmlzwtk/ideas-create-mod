@@ -1,6 +1,7 @@
 package com.xmmlzwtk.ideas_create_mod;
 
 import com.mojang.logging.LogUtils;
+import com.xmmlzwtk.ideas_create_mod.registry.ModBlockEntities;
 import com.xmmlzwtk.ideas_create_mod.registry.ModBlocks;
 import com.xmmlzwtk.ideas_create_mod.registry.ModCreativeTabs;
 import com.xmmlzwtk.ideas_create_mod.registry.ModItems;
@@ -26,6 +27,7 @@ public class IdeasCreateMod {
 
         // 注册各类内容
         ModBlocks.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
         ModItems.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
 

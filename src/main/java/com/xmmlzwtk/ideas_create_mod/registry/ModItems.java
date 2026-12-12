@@ -1,6 +1,7 @@
 package com.xmmlzwtk.ideas_create_mod.registry;
 
 import com.xmmlzwtk.ideas_create_mod.IdeasCreateMod;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
@@ -58,6 +59,11 @@ public class ModItems {
                     () -> new Item(new Item.Properties()));
 
     
+    /** 无限岩浆方块物品。 */
+    public static final RegistryObject<BlockItem> INFINITE_LAVA_SOURCE =
+            ITEMS.register("infinite_lava_source",
+                    () -> new BlockItem(ModBlocks.INFINITE_LAVA_SOURCE.get(), new Item.Properties()));
+
     public static void register(IEventBus modEventBus) {
         ITEMS.register(modEventBus);
     }
