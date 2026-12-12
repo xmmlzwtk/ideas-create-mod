@@ -17,7 +17,7 @@
           "item": "ideas_create_mod:incomplete_infinite_lava"
         },
         {
-          "amount": 250,
+          "amount": 1000,
           "fluid": "minecraft:lava",
           "nbt": {}
         }
@@ -51,7 +51,7 @@
           "item": "ideas_create_mod:incomplete_infinite_lava"
         },
         {
-          "amount": 250,
+          "amount": 1000,
           "fluid": "minecraft:lava",
           "nbt": {}
         }
