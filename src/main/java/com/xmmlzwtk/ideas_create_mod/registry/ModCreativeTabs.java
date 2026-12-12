@@ -11,6 +11,10 @@ import net.minecraftforge.registries.RegistryObject;
 
 /**
  * 创造模式物品栏标签页。
+ *
+ * 只收录可直接获取的材料与成品。序列装配的三个半成品（incomplete_blaze_burner /
+ * incomplete_creation_core / incomplete_kinetic_mechanism）一律不放进创造栏：
+ * 它们只能由序列装配产线产出，放出来会让玩家误以为是可独立合成的物品。
  */
 public class ModCreativeTabs {
 
@@ -23,14 +27,11 @@ public class ModCreativeTabs {
                     // 图标：Create 扳手
                     .icon(() -> AllItems.WRENCH.asStack())
                     .displayItems((parameters, output) -> {
-                        // 把 Create 扳手放进标签页（保证标签页不为空，否则不会显示）
-                        output.accept(AllItems.WRENCH.get());
-                        // 本模组物品
+                        // 本模组材料与成品（半成品不收录，见类注释）
                         output.accept(ModItems.COMPACTED_NETHERRACK.get());
                         output.accept(ModItems.CRUSHED_NETHERRACK.get());
                         output.accept(ModItems.CREATION_CORE.get());
                         output.accept(ModItems.KINETIC_MECHANISM.get());
-                        output.accept(ModItems.INCOMPLETE_BLAZE_BURNER.get());
                         // TODO: 新增物品/方块后，把它们加进这里
                         // output.accept(ModItems.MY_ITEM.get());
                         // output.accept(ModBlocks.MY_BLOCK.get());

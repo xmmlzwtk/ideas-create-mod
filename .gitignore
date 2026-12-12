@@ -19,3 +19,9 @@ run-data/
 # 其他
 eclipse/
 *.launch
+
+# 本地目录树快照（调试用，不进仓库）
+*_tree.txt
+
+# 文件权限诊断/修复备份（本机一次性产物）
+.acl-recovery/

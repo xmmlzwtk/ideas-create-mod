@@ -1,5 +1,18 @@
+REM 命令备忘：逐行复制到 cmd 执行。REM 开头的是注释，不要一起复制。
+
+REM cmd 默认 GBK 代码页，本文件是 UTF-8，中文会乱码；先切到 UTF-8
+chcp 65001 >nul
+
 cd /d J:\xmmlzwtk_ideas_create_mod
-gradlew runClient     :: 启动开发客户端（已内置 Create + JEI）
-gradlew runServer     :: 启动开发服务端
-gradlew runData       :: 数据生成（JSON 配方/战利品表等）
-gradlew build         :: 打包 -> build/libs/*.jar
+
+REM 启动开发客户端（已内置 Create + JEI）
+gradlew runClient
+
+REM 启动开发服务端
+gradlew runServer
+
+REM 数据生成（JSON 配方 / 战利品表等）
+gradlew runData
+
+REM 打包 -> build/libs/*.jar
+gradlew build
